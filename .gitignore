@@ -1,0 +1,23 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment directories
+venv/
+.env/
+.env.*
+
+# PyInstaller files
+build/
+dist/
+*.spec
+yt_to_mp3_gui.exe
+main.exe
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
